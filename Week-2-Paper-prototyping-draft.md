@@ -1,0 +1,17 @@
+## Introduction
+This week I try to make a really rough paper prototype about my initial concept of redesigning the Zoom.
+![Week2 Zoom VR Paper prototyping01](https://github.com/user-attachments/assets/3f0c49d5-6c99-4964-bcec-2e5baa360510)
+![Week2 Zoom VR Paper prototyping03](https://github.com/user-attachments/assets/2f1de616-4020-43c6-8c6b-fb5e7f033de1)
+![Week2 Zoom VR Paper prototyping_input meeting id keyboard input0](https://github.com/user-attachments/assets/7fd3b1e5-0ecf-4e10-bf59-49857f9cd80f)
+![Week2 Zoom VR Paper prototyping03-0](https://github.com/user-attachments/assets/50352e44-3cbc-4ade-8dc5-d5e00dfcbb85)
+![Week2 Zoom VR Paper prototyping04](https://github.com/user-attachments/assets/6a36e554-33b0-4641-9e19-41fb3592b376)
+![Week2 Zoom VR Paper prototyping03-1](https://github.com/user-attachments/assets/9bfcff6d-a595-4df4-8257-4029ee99d35d)
+![Week2 Zoom VR Paper prototyping_share screen](https://github.com/user-attachments/assets/49a7af77-75ee-440d-9f38-a7a376588d99)
+![Week2 Zoom VR Paper prototyping_input meeting id voice input](https://github.com/user-attachments/assets/6ae0e68d-c73c-44a5-ba57-9aae510b7303)
+![Week2 Zoom VR Paper prototyping03-2](https://github.com/user-attachments/assets/937acd32-2275-452f-99dc-6263d39d8904)
+![Week2 Zoom VR Paper prototyping_input meeting id voice input0](https://github.com/user-attachments/assets/6edd562f-d6c8-468c-9050-08be3a9e809a)
+![Week2 Zoom VR Paper prototyping_input meeting id keyboard input](https://github.com/user-attachments/assets/fea494cb-1daa-4150-b64c-26f646be3314)
+![Week2 Zoom VR Paper prototyping_Choose scenario](https://github.com/user-attachments/assets/fed40d8e-20db-4e3f-900b-e80a4a0953ba)
+![Week2 Zoom VR Paper prototyping_Display slides](https://github.com/user-attachments/assets/6ae69435-cf5e-48b2-adae-2ae1d112e487)
+![Week2 Zoom VR Paper prototyping_input meeting id done](https://github.com/user-attachments/assets/b44e166b-8c3d-485e-a4d4-7004a9d73d0b)
+![Week2 Zoom VR Paper prototyping_Choose scenario01](https://github.com/user-attachments/assets/7dc732fa-5ba6-4adc-af91-b9177f546a6f)

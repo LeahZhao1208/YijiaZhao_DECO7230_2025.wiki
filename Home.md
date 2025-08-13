@@ -78,8 +78,7 @@ During Week 2 Studio, I created a **low-fidelity prototype** using paper and car
 
 These iterations aimed to make the experience more intuitive, immersive, and aligned with XR interaction principles such as embodied input and spatial collaboration.
 
-*Prototype photos and interaction sketches will be documented in the GitHub Wiki.*
-
+Prototype photos and interaction sketches will be documented in the [GitHub Wiki](https://github.com/LeahZhao1208/YijiaZhao_DECO7230_2025/wiki/Week-2-Paper-prototyping-draft)
 ---
 
 ## 4. XR Concept and Interactions
